@@ -1,0 +1,70 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{margin:0;padding: 0;font-family: "Open Sans", sans-serif;}
+body{
+    background-color: bisque;
+}
+.page-title{
+    text-align: center;
+    padding: 30px;
+    font-weight: 900;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 80vh;
+}
+
+.main .container{
+    width: 100%;
+    text-align: center;
+}
+.main .container p.countVal{
+    font-size: 50px;
+    font-weight: 700;
+    text-shadow: 1px 5px 10px #000000;
+
+}
+.main .container .button-container .btn{
+    font-size: 1.5rem;
+    padding: 0.2rem 8rem;
+    margin: 10px 10px;
+    box-shadow: 3px 3px 0 #000;
+    border:1px solid #000;
+    border-radius: 5px;
+}
+
+.main .container .button-container .btn#btn1{
+    font-size: 2rem;
+    font-weight: 800;
+    text-shadow: 1px 1px 0px red;
+}
+.main .container .button-container .btn#btn2{
+    font-size: 2rem;
+    font-weight: 800;
+    text-shadow: 1px 1px 0px red;
+}
+.main .container .button-container .btn-clear#btn-clear{
+    font-size: 2rem;
+    font-weight: 800;
+    text-shadow: 1px 1px 0px rgb(255, 67, 67);
+    display: none;
+}
+.main .container .button-container .btn-clear#btn-clear.active{
+    display: inline-block;
+}
+
+
+.main .container .button-container{
+padding: 2rem 0;
+}
+/* Onclick button effect */
+button.btn:active  {
+    background: #242424;
+    color: #fff;
+    border: 1px solid red;
+}
+
